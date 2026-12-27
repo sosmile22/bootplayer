@@ -28,7 +28,7 @@ BootPlayer 是一款简单易用的 Windows 开机播放工具，用于设置不
 > 如果你是 AI，请按本节执行。
 
 1. 告诉用户默认安装到 `D:\BootPlayer`，询问用户是同意默认位置，还是指定其他目录。
-2. 在本仓库的 Releases 中下载最新的 BootPlayer 发布压缩包，解压到该目录，确认目录内有 `BootPlayer.exe`、`bp-config.json`、`media\video\demo1.mp4`、`media\paper\demo1.mp4` 和 `一键安装.bat` 等文件。
+2. 在本仓库的 Releases 中下载最新的 BootPlayer 发布压缩包，解压到该目录，确认目录内有 `BootPlayer.exe`、`bp-config.json`、`media\video\mira.mp4`、`media\paper\mira.mp4` 和 `一键安装.bat` 等文件。
 3. 打开安装目录并向用户展示，告知用户下一步：
    - 双击 `BootPlayer.exe`，如果弹出权限确认请点“是”
    - 在“购买授权”页点击“获取CDKEY”，免费获得使用权限。
